@@ -1,0 +1,27 @@
+{
+  "name": "storage-steward",
+  "version": "0.1.0",
+  "description": "在本机面板和 Codex 中分配本地与云端存储，按内容命名归档，校验副本并记录操作。",
+  "author": {
+    "name": "Storage Steward contributors"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "存储管家",
+    "shortDescription": "自己分配存储，也可交给 Codex 整理。",
+    "longDescription": "统一查看本机、外接硬盘和已接入云盘；手动分配、按内容命名、规则建议、校验传输与恢复记录。原件移除始终由用户另行确认。",
+    "developerName": "Storage Steward contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "打开存储管家，查看我的文件和存储空间",
+      "按内容整理所选资料，先给我命名和存放计划",
+      "查看已完成的归档和恢复选项"
+    ],
+    "brandColor": "#235744"
+  }
+}

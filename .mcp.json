@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "storage-steward": {
+      "command": "./scripts/mcp-server",
+      "cwd": ".",
+      "args": [],
+      "startup_timeout_sec": 30
+    }
+  }
+}

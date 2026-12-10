@@ -1,5 +1,7 @@
 # Storage Steward · 存储管家
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 A macOS storage organizer with a local dashboard and a Codex MCP plugin. Review file names and destinations, copy with content verification, and explicitly confirm before removing local originals.
 
 在同一个面板中管理本地目录、外接硬盘和已授权的云盘。你可以手动安排文件去处，也可以让 Codex 读取有限内容，生成命名、分类和存放计划。
